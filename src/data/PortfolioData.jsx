@@ -7,8 +7,8 @@ export const portfolioData = {
     email: "anuragkashyap2423@gmail.com",
     phone: "9977898640",
     location: "Korba, Chhattisgarh, India",
-    linkedin: "https://www.linkedin.com/in/yourprofile",
-    github: "https://github.com/yourusername",
+    linkedin: "https://www.linkedin.com/in/anurag-kashyap24",
+    github: "https://github.com/AnuragKashyap23",
     leetcode: "https://leetcode.com/anuragkashyap24",
   },
   
@@ -25,6 +25,7 @@ export const portfolioData = {
     { name: "Docker", category: "Tools", rating: 6, color: "blue-400" },
     { name: "DSA", category: "Fundamentals", rating: 7, color: "purple-500" },
     { name: "OOPS", category: "Fundamentals", rating: 8, color: "teal-500" },
+    { name: "Computer Networks", category: "Fundamentals", rating: 7, color: "teal-500" },
   ],
   
   projects: [

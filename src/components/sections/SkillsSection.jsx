@@ -8,8 +8,8 @@ const SkillsSection = ({ data }) => {
     return acc;
   }, {});
 
-  const imageUrl = "https://placehold.co/1920x1080/1a202c/06b6d4?text=Technical+Matrix";
-  const barColorClass = "bg-green-500"; 
+  const imageUrl = "";
+  const barColorClass = "bg-cyan-500"; 
   
   return (
     <PortfolioSection id="skills" title="Technical Skills & Proficiencies" imageUrl={imageUrl}>
@@ -33,7 +33,7 @@ const SkillsSection = ({ data }) => {
                     </span>
                     <span className="ml-3 text-xl font-semibold text-white">{skill.name}</span>
                   </div>
-                  <span className="text-lg font-bold text-green-500">{skill.rating}/10</span>
+                  <span className="text-lg font-bold text-cyan-500">{skill.rating}/10</span>
                 </div>
                 <div className="w-full bg-gray-700 rounded-full h-2.5">
                   <div

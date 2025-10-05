@@ -1,16 +1,17 @@
 import React from 'react';
+import profileImageUrl from '../../assets/Anurag_profile.jpg';
+
 
 const HeroSection = ({ data }) => {
-  const profileImageUrl = "Anurag_profile.jpg"; 
 
   return (
     <div id="home" className="min-h-screen flex items-center justify-center bg-gray-900 pt-20">
       <div className="text-center max-w-4xl px-4 sm:px-6 lg:px-8 py-16">
-        <div className="w-32 h-32 mx-auto mb-6 bg-gray-700 rounded-full flex items-center justify-center border-4 border-cyan-500 overflow-hidden transform hover:scale-105 transition-transform duration-500 shadow-2xl">
+        <div className="w-40 h-200px mx-auto mb-3 bg-gray-700 rounded-3xl flex items-center justify-center border-4 border-cyan-500 overflow-hidden transform hover:scale-105 transition-transform duration-500 shadow-2xl">
           <img
             src={profileImageUrl}
             alt="Anurag Kashyap Profile Photo"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-fill"
             onError={(e) => {
               e.target.onerror = null; 
               e.target.style.display = 'none';
