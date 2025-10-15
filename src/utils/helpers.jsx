@@ -4,6 +4,8 @@ import {
   NodeIcon,
   JavascriptIcon,
   JavaIcon,
+  CIcon,
+  CppIcon,
   PythonIcon,
   DatabaseIcon,
   GitIcon,
@@ -23,8 +25,14 @@ export const getSkillIcon = (name) => {
       return <JavascriptIcon className="w-6 h-6" />;
     case 'Java': 
       return <JavaIcon className="w-6 h-6" />;
+    case 'C': 
+      return <CIcon className="w-6 h-6" />;
+    case 'C++': 
+      return <CppIcon className="w-6 h-6" />;
     case 'Python': 
       return <PythonIcon className="w-6 h-6" />;
+    case 'Leetcode': 
+      return <LeetcodeIcon className="w-6 h-6" />;
     case 'MongoDB':
     case 'MySql': 
       return <DatabaseIcon className="w-6 h-6" />;

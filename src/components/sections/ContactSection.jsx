@@ -1,6 +1,6 @@
 import React from 'react';
 import PortfolioSection from '../common/PortfolioSection';
-import { MailIcon, PhoneIcon, GitHubIcon, LinkedinIcon, CodeIcon } from '../icons/Icons';
+import { MailIcon, PhoneIcon, GitHubIcon, LinkedinIcon, CodeIcon, LeetcodeIcon } from '../icons/Icons';
 
 const ContactSection = ({ data }) => (
   <PortfolioSection id="contact" title="Get In Touch">
@@ -51,7 +51,7 @@ const ContactSection = ({ data }) => (
           title="LeetCode"
           className="text-gray-300 hover:text-cyan-400 transition-all duration-300 transform hover:scale-125"
         >
-          <CodeIcon className="w-10 h-10" />
+          <LeetcodeIcon className="w-10 h-10" />
         </a>
       </div>
     </div>
